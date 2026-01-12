@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(133, 133, 238);
+    font: normal 20px arial;
+}
+
+section{
+    background-color: white;
+    width: 500px;
+    border-radius: 20px;
+    padding: 15px;
+    margin: auto;
+    box-shadow: 5px 5px 10px black;
+    text-align: center;
+    
+}
+header{
+    text-align: center;
+    color: white;
+}
+footer{
+    color: white;
+    text-align: center;
+}
+div{
+    padding: 10px;
+}
